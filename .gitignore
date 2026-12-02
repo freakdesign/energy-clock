@@ -1,0 +1,22 @@
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+dependencies.lock.tmp
+*.bin
+*.elf
+*.map
+.DS_Store
+
+__pycache__/
+*.py[cod]
+
+# Local credentials, profiles, recovery images and agent notes.
+local/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+energy-profile.local.json
+HANDOFF.md

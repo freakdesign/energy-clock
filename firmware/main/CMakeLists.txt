@@ -1,0 +1,1 @@
+idf_component_register(SRCS "panel.c" "energy_clock_112.c" "network.c" INCLUDE_DIRS "." "${CMAKE_BINARY_DIR}/generated" REQUIRES esp_lcd esp_driver_i2c esp_driver_spi esp_driver_ledc esp_timer esp_psram json esp_driver_usb_serial_jtag esp_wifi esp_netif esp_event esp_http_client nvs_flash)

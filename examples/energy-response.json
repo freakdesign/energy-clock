@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "source": "example",
+  "available": true,
+  "updated_at": "2026-01-15T08:30:00Z",
+  "charge_percent": 80,
+  "home_kw": 1.2,
+  "battery_kw": -2.4,
+  "grid_connected": true,
+  "solar_kw": 3.6
+}

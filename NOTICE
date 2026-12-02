@@ -1,0 +1,17 @@
+Energy Clock
+Copyright 2026 Jason (Freakdesign)
+
+The ST7701 initialization sequence in firmware/main/st7701_init.h is
+adapted from Waveshare's ESP32-S3-LCD-2.8C non-touch demo. Waveshare
+permitted redistribution of the adapted sequence as source and compiled
+firmware in this public Apache-2.0 project. See docs/licensing.md.
+
+The Montserrat glyph subset in firmware/main/energy_clock_112.c is
+Copyright 2011 The Montserrat Project Authors and is licensed separately
+under the SIL Open Font License 1.1. Its full notice and licence are in
+firmware/main/Montserrat-OFL.txt.
+
+The build fetches LVGL and uses ESP-IDF. Their respective licences and
+third-party notices continue to apply. See docs/licensing.md.
+
+This is an independent community project, not an official Waveshare product.

@@ -1,0 +1,15 @@
+{
+  "type": "snapshot",
+  "device": "energy-clock",
+  "profile": "0bcd7110b1169bb9314418df370d2cb709cffee61ff9dbe4d97cfd872e084c90",
+  "mode": "DEMO",
+  "nonce": "0123456789abcdef0123456789abcdef",
+  "values": {
+    "energy.battery": "80%",
+    "energy.home": "1.2kW",
+    "energy.power": "-2.4kW",
+    "energy.grid": "on",
+    "energy.solar": "3.6kW"
+  },
+  "actions": []
+}

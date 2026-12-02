@@ -1,0 +1,19 @@
+{
+  "device": "energy-clock",
+  "board": "waveshare-s3-lcd-2.8c",
+  "power": "usb",
+  "role": "energy",
+  "pages": [
+    {
+      "title": "ENERGY",
+      "layout": "clock-energy",
+      "tiles": [
+        {"label": "Battery", "source": "energy.battery", "demo": "80%"},
+        {"label": "Home", "source": "energy.home", "demo": "1.2kW"},
+        {"label": "Battery power", "source": "energy.power", "demo": "-2.4kW"},
+        {"label": "Grid", "source": "energy.grid", "demo": "on"}
+      ],
+      "actions": []
+    }
+  ]
+}
